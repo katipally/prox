@@ -43,7 +43,7 @@ When a choice would change the answer, the agent asks first, with a diagram to h
 
 ## Run it
 
-You don't have to clone anything. Open https://yash3471-prox.hf.space, go to
+You don't have to clone anything. Open [https://yashwanttth-prox.hf.space](https://yashwanttth-prox.hf.space/), go to
 Settings, Providers, paste your own Anthropic API key (the brief says you plug in
 your own), and start asking. A free Hugging Face Space sleeps when idle, so the
 first request may take 30 to 60 seconds to wake.
